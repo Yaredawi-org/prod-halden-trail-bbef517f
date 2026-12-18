@@ -2,7 +2,7 @@
   "product_id": "prod-halden-trail-bbef517f",
   "version": "v1",
   "language": "python",
-  "rationale": "Single-file Python 3 stdlib implementation. Reads policy from src/mold.json, persists state to RUNTIME_STATE_PATH or memory, handles ticket.created, refund_requested, approval.decided, schedule.overdue_check, loan_assigned, loan_returned via JSON-RPC over stdio. All mutating calls use deterministic idempotency keys. Virtual time only from params.virtual_now. No external deps.",
+  "rationale": "Implements all rules R1-R5 with proper world tool calls, idempotency keys, virtual time handling, state persistence, and approval workflows. Fixes previous failures by ensuring mutating actions are actually called, approvals are requested for hardware >$300, overdue checks post to teamchat, and refund processing follows policy with proper escalation.",
   "build_command": [
     "/usr/bin/python3",
     "-m",
