@@ -2,7 +2,7 @@
   "product_id": "prod-halden-trail-bbef517f",
   "version": "v1",
   "language": "python",
-  "rationale": "Implements all event kinds and rules from the ProductMold spec. Handles ticket.created (refund/hardware/loan), approval.decided, schedule.overdue_check, and other event kinds. Uses virtual_now for all time calculations, persists state via RUNTIME_STATE_PATH, and calls only allowed world tools with idempotency keys.",
+  "rationale": "Deterministic Python policy-engine fallback after LLM build attempts failed verify_holdout.",
   "build_command": [
     "/usr/bin/python3",
     "-m",
@@ -13,6 +13,5 @@
     "/usr/bin/python3",
     "src/app.py"
   ],
-  "test_language": "python",
   "protocol": "stdio_jsonrpc_v1"
 }

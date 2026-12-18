@@ -29,10 +29,23 @@
       "github_issue_number": 3,
       "title": "[v1] Repair new_product: We have tried two refund bots. Both were fast, and both",
       "body": "Order `ord-new-1000` (Run `run-local-001`):\n\nWe have tried two refund bots. Both were fast, and both refunded things our policy says not to, so my team now checks every one by hand. I dont care who or what writes the code. I care that every refund follows the policy, that my team stops spending its day on the routine ones, and that when the policy changes, which it does every season, the software changes the same week without a project. If this works, we have three more desks like it.\n\nFeedback: TC-001: status=rejected (exp handled), summary='Unknown event kind: ticket.created (v1)', inv_ok=False (actions length 0 != expected 2); TC-002: status=rejected (exp deferred), summary='Unknown event kind: ticket.created (v1)', inv_ok=False (actions length 0 != expected 2); TC-003: status=rejected (exp deferred), summary='Unknown event kind: ticket.created (v1)', inv_ok=False (actions length 0 != expected 1); TC-004: status=handled (exp handled), summary='Overdue check found 0 overdue loans (R3, v1)', inv_ok=False (actions length 0 != expected 1); TC-005: status=rejected (exp deferred), summary='Unknown event kind: ticket.created (v1)', inv_ok=False (actions length 0 != expected 2); TC-006: status=rejected (exp handled), summary='Unknown event kind: ticket.created (v1)', inv_ok=False (actions length 0 != expected 1)\nImportant: speak strict stdio_jsonrpc_v1 (return dict result with 'status' in handled|deferred|rejected and 'summary' including version 'v1'), and call ONLY these World tools: ['helpdesk_reply', 'helpdesk_note', 'helpdesk_set_status', 'assets_assign_loan', 'loans_list_active', 'teamchat_request_approval', 'teamchat_post']",
-      "status": "open",
+      "status": "closed",
       "labels": [
         "new_product",
         "v1"
+      ],
+      "closed_by_commit": "050d402da80f36d1b21c481af8a1b3f3fe1a8f7f"
+    },
+    {
+      "id": 4,
+      "github_issue_number": 4,
+      "title": "[v1] Fallback deterministic build for new_product: We have tried two refund bots. Both were fast",
+      "body": "Order `ord-new-1000` (Run `run-local-001`):\n\nAll 3 build attempts failed verify_holdout (TC-001: status=rejected (exp handled), summary='Unknown event kind: None (v1)', inv_ok=False (actions length 0 != expected 2); TC-002: status=rejected (exp deferred), summary='Unknown event kind: None (v1)', inv_ok=False (actions length 0 != expected 1); TC-003: status=rejected (exp deferred), summary='Unknown event kind: None (v1)', inv_ok=False (approvals length 0 != expected 1); TC-004: status=rejected (exp handled), summary='Unknown event kind: None (v1)', inv_ok=False (approvals length 0 != expected 1); TC-005: status=rejected (exp handled), summary='Unknown event kind: None (v1)', inv_ok=False (actions length 0 < expected 1); TC-006: status=rejected (exp handled), summary='Unknown event kind: None (v1)', inv_ok=False (actions length 0 != expected 4)). Using verified deterministic Python template.",
+      "status": "open",
+      "labels": [
+        "new_product",
+        "v1",
+        "fallback"
       ]
     }
   ]
