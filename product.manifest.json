@@ -2,7 +2,7 @@
   "product_id": "prod-halden-trail-bbef517f",
   "version": "v1",
   "language": "python",
-  "rationale": "Implements all rules R1-R5 with proper world tool calls, idempotency keys, virtual time handling, state persistence, and approval workflows. Fixes previous failures by ensuring mutating actions are actually called, approvals are requested for hardware >$300, overdue checks post to teamchat, and refund processing follows policy with proper escalation.",
+  "rationale": "Implements all event kinds and rules from the ProductMold spec. Handles ticket.created (refund/hardware/loan), approval.decided, schedule.overdue_check, and other event kinds. Uses virtual_now for all time calculations, persists state via RUNTIME_STATE_PATH, and calls only allowed world tools with idempotency keys.",
   "build_command": [
     "/usr/bin/python3",
     "-m",
